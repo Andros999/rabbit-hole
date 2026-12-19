@@ -1,6 +1,7 @@
 ![Rabbit Hole — a white-tailed rabbit at the entrance to a moonlit tunnel](assets/rabbit-hole.png)
 
 # Rabbit Hole
+[Нет Telegram или звёзд? Инструкция на русском](START-RU.md)
 
 Rabbit Hole is a planned Telegram VPN service for travelers using shared Wi-Fi in hotels, cafés and airports. This repository describes a 20-person pilot. It contains the design and artwork only. No software or checkout is live here.
 
@@ -31,9 +32,11 @@ Both clients are independent third-party apps. Our service shares its name with 
 
 | Pass | Validity | Total data | Telegram Stars |
 | --- | ---: | ---: | ---: |
-| White Rabbit | 7 days | 25 GB | 69 ⭐ |
-| Tea Party | 30 days | 100 GB | 199 ⭐ |
-| Looking Glass | 30 days | 250 GB | 349 ⭐ |
+| White Rabbit | 7 days | 25 GB | 99 ⭐ |
+| Tea Party | 30 days | 100 GB | 299 ⭐ |
+| Looking Glass | 30 days | 250 GB | 449 ⭐ |
+| Cheshire Cat | 90 days | 300 GB | 799 ⭐ |
+| Wonderland | 180 days | 600 GB | 1,499 ⭐ |
 
 Each pass is for one person. The clock starts when access is ready. Uploads and downloads count toward one allowance across all locations. Access ends when time or data runs out. Renewals are manual during the pilot.
 
