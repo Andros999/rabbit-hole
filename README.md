@@ -48,6 +48,8 @@ Rabbit Hole does not promise anonymity, protection from phishing or access to sp
 
 ## Privacy and support
 
+If you first start the bot through an invitation link, the bot records which Telegram account invited you. The inviter sees aggregate counts only.
+
 The bot will use a Telegram user ID, order and payment references, subscription dates, access credentials and usage counters. The proposed checkout requests no phone number or email. Telegram and hosting providers have their own data practices. The pilot must document actual logging and retention before accepting payments.
 
 Use `/paysupport` for payment issues once the bot launches. If activation is delayed, keep your order reference and avoid paying twice. Never post credentials, subscription links, QR codes or payment receipts in public GitHub issues.

@@ -6,7 +6,8 @@
 
 - Первый раз? [Установите Telegram на телефон](https://telegram.org/apps) и зарегистрируйтесь по номеру.
 - На компьютере — [скачайте Telegram Desktop](https://github.com/telegramdesktop/tdesktop).
-- Не подключается на ПК? [Скачайте TG WS Proxy](https://github.com/Flowseal/tg-ws-proxy/releases), запустите и следуйте подсказкам.
+
+**Telegram не работает?** На ПК удобно подключить локальный MTProto-прокси. [Скачайте TG WS Proxy](https://github.com/Flowseal/tg-ws-proxy/releases), запустите и по подсказкам подключите прокси в Telegram Desktop. Оставьте программу открытой, пока пользуетесь Telegram.
 
 ### 2. Выберите тариф и пополните баланс ⭐
 
