@@ -1,4 +1,4 @@
-![Rabbit Hole — a white origami rabbit diving into neon rings beside a terminal prompt](assets/dracula.png)
+![Rabbit Hole — a white pixel-art rabbit diving into neon rings beside a terminal prompt](assets/dracula-pixel.png)
 
 # Rabbit Hole
 
