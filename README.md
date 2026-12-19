@@ -1,6 +1,9 @@
 ![Rabbit Hole — a white-tailed rabbit at the entrance to a moonlit tunnel](assets/rabbit-hole.png)
 
 # Rabbit Hole
+
+[Open @RabbitHoleConnectBot](https://t.me/RabbitHoleConnectBot) · Payments are disabled.
+
 [Нет Telegram или звёзд? Инструкция на русском](START-RU.md)
 
 Rabbit Hole is a planned Telegram VPN service for travelers using shared Wi-Fi in hotels, cafés and airports. This repository describes a 20-person pilot. It contains the design and artwork only. No software or checkout is live here.
