@@ -41,7 +41,7 @@ Both clients are independent third-party apps. Our service shares its name with 
 | Cheshire Cat | 90 days | 300 GB | 799 ⭐ |
 | Wonderland | 180 days | 600 GB | 1,499 ⭐ |
 
-Each pass is for one person. The clock starts when access is ready. Uploads and downloads count toward one allowance across all locations. Access ends when time or data runs out. Renewals are manual during the pilot.
+**Each pass covers one device for one person.** The clock starts when access is ready. Uploads and downloads count toward one allowance across all locations. Access ends when time or data runs out. Renewals are manual during the pilot.
 
 ## What the tunnel protects
 
