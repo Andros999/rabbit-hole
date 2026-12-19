@@ -1,4 +1,4 @@
-![Rabbit Hole — a white-tailed rabbit at the entrance to a moonlit tunnel](assets/rabbit-hole.png)
+![Rabbit Hole — a white origami rabbit diving into neon rings beside a terminal prompt](assets/dracula.png)
 
 # Rabbit Hole
 
